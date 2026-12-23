@@ -1,0 +1,17 @@
+button { color: #000; background: #fff; border: 1px solid #000; padding: .25rem .5rem; }
+button:hover { background: #eee; }
+button:disabled { opacity: .5; }
+input, select, textarea { width: 100%; max-width: 40rem; padding: .25rem; color: #000; background: #fff; border: 1px solid #000; }
+#center, .welcome-panel { width: 100%; max-width: 60rem; margin: 0; padding: 0; }
+#center > .hero { display: none; }
+#center code { padding: 0; }
+#center > ul, #center > div > ul { padding-left: 1.5rem; }
+#center li input, #center li select, #center li textarea { display: block; margin-top: .25rem; }
+#center > div[style] { display: block; }
+#next-steps, #social, .ticks, #spacer { display: none; }
+.welcome-copy { margin-bottom: 1rem; }
+.page-navigation { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+.eyebrow, .role-code, .role-action { display: none; }
+.role-grid { display: block; }
+.role-card { display: block; min-height: 0; margin: 0 0 .5rem; padding: .25rem .5rem; text-align: left; }
+.counter-utility { margin-top: 1rem; }

@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+html, body, #root { min-width: 320px; min-height: 100%; margin: 0; }
+body { min-height: 100vh; color: #000; background: #fff; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+.app-shell { min-height: 100vh; }
+.sidebar { padding: 1rem; border-bottom: 1px solid #000; }
+.brand { color: inherit; }
+.brand-mark, .nav-caption, .nav-icon, .sidebar-note, .topbar-status, .app-footer { display: none; }
+.brand strong { font-weight: 400; }
+.primary-nav { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1rem; }
+.nav-link { color: #00e; }
+.nav-link.is-active { color: #000; }
+.main-column { min-width: 0; }
+.topbar { padding: 1rem; border-bottom: 1px solid #000; }
+.breadcrumb { display: flex; gap: .5rem; }
+.page-content { padding: 1rem; }
