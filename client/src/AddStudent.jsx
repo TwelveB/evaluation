@@ -9,11 +9,10 @@ function App() {
     password: "",
     first_name: "",
     last_name: ""
-  });
+  }); //เซฟข้อมูลต่างๆ
   const saveData = async () => {
     try {
       const res = await axios.post(`http://localhost:5000/api/admin/addStudent`,Form);
-
 
       const data = await res.data;
       console.log(data);
@@ -50,7 +49,7 @@ function App() {
 
         <ul>
             <li>รหัสนักเรียน:<input
-              name="student_code"
+              name="student_code" //ต้องให้ชื่อตรงกับใน Form
               value={Form.student_code} 
               onChange={(e)=> ChangeInput(e)}
               type="text">

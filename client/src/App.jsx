@@ -4,10 +4,10 @@ import './App.css'
 
 
 function App() {
-  const [count, setCount] = useState(0)
-  const navigate = useNavigate()
+  const [count, setCount] = useState(0);
+  const navigate = useNavigate();
 
-  const changePage = (target) => {
+  const changePage = (target) => { //ฟังก์ชั่นไปยังหน้าต่างๆ
     navigate(target)
   }
 
@@ -21,6 +21,7 @@ function App() {
       </div>
 
       <div className="role-grid">
+        {/* ปุ่มหลักๆ ที่ใช้คือ onClick={()=> ชื่อฟังก์ชั่น() } ต้องมีเพราะเอาไว้ใช้เรียกใช้งานฟังก์ชั่นต่างๆ ตอนกด*/}
         <button className="role-card" onClick={() => changePage("/login/admin")}>
           <strong>login as admin</strong>
         </button>

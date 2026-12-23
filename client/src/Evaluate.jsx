@@ -25,12 +25,13 @@ function App() {
 
       data.forEach((item) => {
         if (item.score !== null && item.score !== undefined) {
-          initialScores[item.criterion_id] = item.score;
+          initialScores[item.criterion_id] = item.score; //แยกคะแนนไปเก็บในอีกตัวแปร
+          //ไม่ต้องเข้าใจมาก จำให้ได้ก็พอ
         }
       });
 
-      setCurrentData(data);
-      setScores(initialScores);
+      setCurrentData(data); //เซฟข้อมูล
+      setScores(initialScores); //เซฟคะแนน
 
     } catch (err) {
       console.log(err);
@@ -40,7 +41,7 @@ function App() {
   };
 
   const saveData = async () => {
-    const Payload = CurrentData.map(item => ({
+    const Payload = CurrentData.map(item => ({ //เซฟคะแนนแต้ละส่วนพร้อมนำส่งไปบันทึกที่เซิฟเวอร์
       criterion_id: item.criterion_id,
       score: scores[item.criterion_id]
     }));
@@ -91,14 +92,13 @@ function App() {
             {loading ? (
               <li>loading...</li>
             ) : (
-              CurrentData.map(item => (
+              CurrentData.map(item => ( //ลูปค่าใน CurrentData หรือข้อมูลที่เราดึงมา
                 <li key={item.criterion_id}>
-                  {item.title}:
-
+                  {item.title}: 
                   <input
-                    value={scores[item.criterion_id] ?? ''}
+                    value={scores[item.criterion_id] ?? ''} //ดึงคะแนนมาแสดง
                     onChange={(e) =>
-                      ChangeInput(e.target.value, item.criterion_id)
+                      ChangeInput(e.target.value, item.criterion_id) //นำฟังก์ชั่นส่วนที่เปลีย่นคะแนนมาใส่
                     }
                     type="number"
                   />

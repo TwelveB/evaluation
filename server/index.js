@@ -205,7 +205,6 @@ app.post('/api/login/student', async (req, res)=>{
     }
 })
 
-
 app.post('/api/login/admin', async (req, res)=>{
     try {
         const {username, password} = req.body;
